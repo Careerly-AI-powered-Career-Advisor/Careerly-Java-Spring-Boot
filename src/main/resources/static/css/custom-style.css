@@ -1,0 +1,15 @@
+@charset "UTF-8";
+#header .wrap-search-account {
+	max-width: 270px;
+}
+.blog-item .blog-title {
+	min-height: 86px;
+}
+.blog-item .blog-short-content {
+	display: -webkit-box !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+} 
